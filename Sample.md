@@ -1,4 +1,4 @@
-`<?php
+> <?php
 class RewriteURL extends XCube_ActionFilter
 {
 	function preFilter()
@@ -145,4 +145,4 @@ if(0) {
 //    var_dump($sysutil_rewrite_rules_from2);var_dump($sysutil_rewrite_rules_to2);
     $s = preg_replace($sysutil_rewrite_rules_from2, $sysutil_rewrite_rules_to2, $s) ;
     return $s;
-}`
+}
